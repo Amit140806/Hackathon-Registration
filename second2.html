@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, ;
+            background-color: white;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+        }
+
+        header {
+            background: #444;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .info-item {
+            gap: 8px;
+            padding: 8px;
+            background: white;
+        }
+
+        .info-icon {
+            width: 24px;
+            height: 24px;
+            background: #777;
+            color: white;
+           
+        }
+
+        .contact-form {
+            padding: 10px;
+            background: white;
+        }
+
+        .form-group {
+            margin-bottom: 10px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 3px;
+            font-size: 14px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 6px;
+            border: 1px solid darkgrey;
+            font-size: 13px;
+        }
+
+        textarea {
+            min-height: 80px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: darkgrey;
+            color: white;
+            padding: 8px;
+            border: none;
+            font-size: 14px;
+            width: 100%;
+           
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Contact Us</h1>
+            <p>Send us a message</p>
+        </header>
+
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon"></div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>hello@example.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"></div>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+91 8000980009</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"></div>
+                    <div>
+                        <h3>Address</h3>
+                        <p>Near Kiet College<br>Ghaziabad</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"></div>
+                    <div>
+                        <h3>Hours</h3>
+                        <p>Mon-Fri: 9AM - 6PM<br>Sat-Sun: Closed</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
